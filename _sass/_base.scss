@@ -211,6 +211,15 @@ blockquote {
   }
 }
 
+@media (max-width: 575.98px) {
+  .profile.float-right,
+  .profile.float-left {
+    float: none !important;
+    width: 60%;
+    margin: 0.5rem auto 1.5rem;
+  }
+}
+
 .post-description {
   margin-bottom: 2rem;
   font-size: 0.875rem;
@@ -681,6 +690,11 @@ footer.sticky-bottom {
       .abbr {
         height: 2rem;
         margin-bottom: 0.5rem;
+
+        // Phones: columns stack, so let the preview image take its own height.
+        @media (max-width: 575.98px) {
+          height: auto;
+        }
 
         abbr {
           display: inline-block;

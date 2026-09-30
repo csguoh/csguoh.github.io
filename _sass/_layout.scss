@@ -54,8 +54,11 @@ body.sticky-bottom-footer {
   // CSS equivalent of \vspace{-XX}: negative margin-top pulls the
   // photo+address upward. More negative = higher. Adjust this value
   // to tune vertical alignment with the text paragraphs.
+  // Desktop only: on phones the profile is centered above the text.
   &.float-right {
-    margin-top: -3rem;
+    @media (min-width: 576px) {
+      margin-top: -3rem;
+    }
   }
 }
 
@@ -107,6 +110,36 @@ html[data-theme="dark"] {
   margin-bottom: 2.5rem;
 
   .table-responsive {
-    overflow-y: scroll;
+    max-height: 16vw;
+    overflow-y: auto;
+
+    @media (max-width: 575.98px) {
+      max-height: 15rem;
+    }
+  }
+
+  th {
+    width: 150px;
+  }
+
+  // Phones: stack the date above the text.
+  @media (max-width: 575.98px) {
+    padding: 0.75rem 1rem;
+
+    table,
+    tbody,
+    tr,
+    th,
+    td {
+      display: block;
+      width: auto;
+      padding: 0;
+    }
+
+    th {
+      padding-top: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--global-text-color-light);
+    }
   }
 }

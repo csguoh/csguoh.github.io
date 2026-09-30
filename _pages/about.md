@@ -48,136 +48,136 @@ email: cshguo[at]gmail[dot]com
 
 ### News
 <div class="news">
-  <div class="table-responsive" style="max-height: 16vw">
+  <div class="table-responsive">
     <table class="table table-sm table-borderless">
       <tr>
-        <th scope="row" style="width: 150px;">Sept. 2026</th>
+        <th scope="row">Sept. 2026</th>
         <td>
         I start my PhD journey at <a href="https://www.epfl.ch/en/" target="_blank"><b>EPFL</b></a> with the <a href="https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/" target="_blank"><b>EDIC Fellowship</b></a>!
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">June 2026</th>
+        <th scope="row">June 2026</th>
         <td>
         I graduated from <a href="https://www.tsinghua.edu.cn/en/" target="_blank"><b>Tsinghua University</b></a> and was honored as the <strong>Outstanding Master Graduate</strong>.
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">May 2026</th>
+        <th scope="row">May 2026</th>
         <td>
         My master's work was selected as the <strong>Outstanding Master Thesis</strong> at Tsinghua University.
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Feb 2026</th>
+        <th scope="row">Feb 2026</th>
         <td>
         I served as the co-organizer of the <a href="https://www.cvlai.net/ntire/2026/" target="_blank"><b>CVPR 2026 NTIRE Workshop</b></a> on Efficient Super-Resolution, Image Denoising, and AI-Flash Portrait tracks.
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Jan 25, 2026</th>
+        <th scope="row">Jan 25, 2026</th>
         <td>
         The LLM inference speedup work <a href="https://github.com/csguoh/OBR" target="_blank"><b>OBR</b></a> during my internship at ETH Zürich has been accepted by <strong>ICLR 2026</strong>!
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">June 26, 2025</th>
+        <th scope="row">June 26, 2025</th>
         <td>
         Our <a href="https://github.com/csguoh/FastVAR" target="_blank"><b>FastVAR</b></a> has been accepted by ICCV25🥳.
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">June 03, 2025</th>
+        <th scope="row">June 03, 2025</th>
         <td>
         I start my summer internship at <a href="https://www.epfl.ch/en/" target="_blank"><b>EPFL</b></a> in Lausanne:D 
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">May 02, 2025</th>
+        <th scope="row">May 02, 2025</th>
         <td>
         Our IntLoRA has been accepted by  <strong>ICML2025</strong>! Check our paper <a href="https://arxiv.org/abs/2410.21759" target="_blank"><b>here</b></a> :D
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Apr 29, 2025</th>
+        <th scope="row">Apr 29, 2025</th>
         <td>
         Two papers have been accepted by  <strong>IJCAI2025</strong>.
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Mar 28, 2025</th>
+        <th scope="row">Mar 28, 2025</th>
         <td>
         We release <a href="https://github.com/csguoh/FastVAR" target="_blank"><b>FastVAR</b></a>, a new cached token pruning method for <strong>2.7x faster</strong> Visual Auto-regressive Modeling.
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Feb 27, 2025</th>
+        <th scope="row">Feb 27, 2025</th>
         <td>
         Congrats! Our MambaIRv2 has been accepted by  <strong>CVPR2025</strong>!
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Feb 08, 2025</th>
+        <th scope="row">Feb 08, 2025</th>
         <td>
         We are organizing the CVPR25 Workshop <a href="https://www.cvlai.net/ntire/2025/" target="_blank"><b>NTIRE 2025 Challenge</b></a> on <a href="https://codalab.lisn.upsaclay.fr/competitions/21560" target="_blank"><b> Image Denosing</b></a>. 
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Feb 07, 2025</th>
+        <th scope="row">Feb 07, 2025</th>
         <td>
         We are organizing the CVPR25 Workshop <a href="https://www.cvlai.net/ntire/2025/" target="_blank"><b>NTIRE 2025 Challenge</b></a> on  <a href="https://codalab.lisn.upsaclay.fr/competitions/21620" target="_blank"><b>Efficient Super-Resolution</b></a>. 
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Dec 22, 2024</th>
+        <th scope="row">Dec 22, 2024</th>
         <td>
           Our work CALF, a LLM-based time series foundation models, has been accepted by <strong>AAAI2025</strong>!
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Nov 30, 2024</th>
+        <th scope="row">Nov 30, 2024</th>
         <td>
           Big News! <strong>MambaIRv2</strong> has been Arxived with huge performance leap! Check our paper <a href="http://arxiv.org/abs/2411.15269" target="_blank"><b>here</b></a>.
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Nov 15, 2024</th>
+        <th scope="row">Nov 15, 2024</th>
         <td>
          Congratulations! I have been honored as the <strong>Top Reviewer</strong> by <a href="https://neurips.cc/Conferences/2024/ProgramCommittee#top-reviewers" target="_blank">NeurIPS24 PCs</a>!
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Oct 15, 2024</th>
+        <th scope="row">Oct 15, 2024</th>
         <td>
           We release <strong>IntLoRA</strong>, which allows LoRA tuning on quantized models. Check our paper <a href="https://arxiv.org/pdf/2410.21759" target="_blank"><b>here</b></a> :D
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Sep 30, 2024</th>
+        <th scope="row">Sep 30, 2024</th>
         <td>
           Two first-author works, AdaptIR and ReFIR, have been accepted by <strong>NeurIPS2024</strong>!
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Jul 03, 2024</th>
+        <th scope="row">Jul 03, 2024</th>
         <td>
           Important! We have released the <a href="https://github.com/csguoh/Awesome-Mamba-in-Low-Level-Vision" target="_blank"><b>Awesome-Mamba-in-LLV</b></a>, collecting recent Mamba-based methods!
         </td>
       </tr> 
       <tr>
-        <th scope="row" style="width: 150px;">Jul 01, 2024</th>
+        <th scope="row">Jul 01, 2024</th>
         <td>
           The first Mamba-based image restoration backbone, <strong>MambaIR</strong>, has been accepted by <strong>ECCV2024</strong>!
         </td>
       </tr> 
             <tr>
-        <th scope="row" style="width: 150px;">Aug 04, 2023</th>
+        <th scope="row">Aug 04, 2023</th>
         <td>
           One knowledge distillation based OCR for real-world degraded scene was accepted by <strong>MM2023</strong>!
         </td>
       </tr> 
             <tr>
-        <th scope="row" style="width: 150px;">Apr 15, 2023</th>
+        <th scope="row">Apr 15, 2023</th>
         <td>
          One text image super-resolution work has been accepted by <strong>IJCAI2023</strong>!
         </td>
