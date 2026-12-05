@@ -36,8 +36,9 @@ My current research interests include:
 <div class="alert alert-info collab-alert">
 <span>
 <b>Looking for academic collaborations!</b> <br>
-I am always open to potential collaborations on the above research topics, and welcome motivated students to work with me on projects targeting top-tier conferences. Feel free to reach out 🤗 <br>
-<b>For EPFL Master Student</b>: If you want to do any form of project (e.g., semester projects, Summer@EPFL, lab internships, etc.), welcome to refer to <a href="https://brbiclab.epfl.ch/join-us/" target="_blank">this link</a> to submit your application and CC <a href="mailto:cshguo@gmail.com">cshguo@gmail.com</a> at any time you like.</span>
+I am always open to potential collaborations on the above research topics and welcome motivated students to work with me on projects targeting top-tier conferences. 🤗 <br>
+If you are interested in working with me through semester projects, research internships, Summer@EPFL, or other forms of collaboration, please first submit your application through our lab's <a href="https://brbiclab.epfl.ch/join-us/" target="_blank">application form</a> and CC me at <a href="mailto:cshguo@gmail.com">cshguo@gmail.com</a>.
+</span>
 </div>
 
 
