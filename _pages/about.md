@@ -17,7 +17,7 @@ social: true # includes social icons at the bottom of the page
 
 Hi, there 👋
 
-I am currently a PhD student in Computer Science at <a href="https://www.epfl.ch/en/" target="_blank">EPFL</a>, advised by Prof. <a href="https://brbiclab.epfl.ch/" target="_blank">Maria Brbić</a>. I also work closely with Prof. <a href="https://ofsoundof.github.io/" target="_blank">Yawei Li</a> at NTU and Prof. <a href="https://scholar.google.com/citations?user=MqJNdaAAAAAJ" target="_blank">Tao Dai</a> at SZU. Prior to that, I received my master’s degree from <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a> under the supervision of Prof. <a href="https://scholar.google.com/citations?user=koAXTXgAAAAJ" target="_blank">Shu-Tao Xia</a>, and my dual bachelor’s degrees in Engineering and Economics from <a href="https://en.nankai.edu.cn/" target="_blank">Nankai University</a>.
+I am currently a PhD student in Computer Science at <a href="https://www.epfl.ch/en/" target="_blank">EPFL</a>, advised by Prof. <a href="https://brbiclab.epfl.ch/" target="_blank">Maria Brbić</a>. I also work closely with Prof. <a href="https://ofsoundof.github.io/" target="_blank">Yawei Li</a> at NTU and Prof. <a href="https://scholar.google.com/citations?user=MqJNdaAAAAAJ" target="_blank">Tao Dai</a> at SZU. Prior to that, I received my master’s degree from <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a> under the supervision of Prof. <a href="https://scholar.google.com/citations?user=koAXTXgAAAAJ" target="_blank">Shu-Tao Xia</a>, and my dual bachelor’s degrees in CS and Finance from <a href="https://en.nankai.edu.cn/" target="_blank">Nankai University</a>.
 
 ---
 
@@ -25,7 +25,7 @@ My research focuses on building <span class="mystrong">generalizable</span> and 
 
 My current research interests include:
 
-- <span class="mystrong">AI for Science</span>. I am interested in developing generalizable and efficient foundation models for biology. My current research explores the relationships between genomic sequences, gene regulation, and cellular states through multi-omics modeling, with an emphasis on generalization across cell types, tissues, and species. My long-term goal is to build unified biological foundation models that integrate diverse omics modalities and advance biological discovery and biomedical research.
+- <span class="mystrong">AI for Science</span>. I am interested in developing generalizable and efficient foundation models for biology. My current research explores the relationships between genomic sequences, gene regulation, and cellular states through multi-omics modeling, with an emphasis on generalization across cell types, tissues, and species.
 
 - <span class="mystrong">Efficient AI</span>. My work covers a broad range of model compression and acceleration techniques for LLMs and Diffusion models, including efficient model design (<a href="https://github.com/csguoh/MambaIR" target="_blank">MambaIR family</a>), pruning (<a href="https://github.com/csguoh/FastVAR" target="_blank">FastVAR</a>), caching (<a href="https://csguoh.github.io/project/DummyForcing/" target="_blank">Dummy-Forcing</a>), quantization (<a href="https://github.com/csguoh/OBR" target="_blank">OBR</a>), parameter-efficient adaptation (<a href="https://github.com/csguoh/AdaptIR" target="_blank">AdaptIR</a>), knowledge distillation (<a href="https://github.com/csguoh/KD-LTR" target="_blank">KD-LTR</a>, <a href="https://github.com/Hank0626/CALF" target="_blank">CALF</a>), and tensor decomposition (<a href="https://github.com/csguoh/intlora" target="_blank">IntLoRA</a>). All the above-mentioned works are my <span class="mystrong">first-author</span> works published at top-tier CV&ML conferences.
 
@@ -34,8 +34,8 @@ My current research interests include:
 <div class="alert alert-info collab-alert">
 <span>
 <b>Looking for academic collaborations!</b> <br>
-I am always open to potential collaborations on the above research topics and welcome motivated students to work with me on projects targeting top-tier conferences. 🤗 <br>
-If you are interested in working with me through semester projects, research internships, Summer@EPFL, or other forms of collaboration, please first submit your application through our lab's <a href="https://brbiclab.epfl.ch/join-us/" target="_blank">application form</a> and CC me at <a href="mailto:cshguo@gmail.com">cshguo@gmail.com</a>.
+I am always open to potential collaborations on the above research topics and welcome motivated students to work with me on projects. 🤗 <br>
+If you are interested in working with me through semester projects, research internships, Summer@EPFL, or thesis, please first submit your application through our lab's <a href="https://brbiclab.epfl.ch/join-us/" target="_blank">application form</a> and CC me</a>.
 </span>
 </div>
 
